@@ -1,0 +1,12 @@
+# Frontend dropouts
+frontend/node_modules/
+frontend/dist/
+
+# Backend dropouts
+backend/target/
+backend/.gradle/
+
+# IDE files
+.idea/
+.vscode/
+*.iml

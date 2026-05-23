@@ -1,0 +1,4 @@
+com\ecommerce\backend\BackendApplication.class
+com\ecommerce\backend\controller\ProductController.class
+com\ecommerce\backend\model\Product.class
+com\ecommerce\backend\repository\ProductRepository.class
